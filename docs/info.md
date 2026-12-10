@@ -1,20 +1,11 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+The combinational full adder adds A, B, and carry-in to produce a sum and carry-out. The sum is the XOR of the three inputs. Carry-out is high when at least two inputs are high.
 
 ## How to test
 
-Explain how to use your project
+Drive A, B, and carry-in on inputs 0, 1, and 2. Apply all eight input combinations. Read sum on output 0 and carry-out on output 1. Together, these bits should equal A + B + carry-in. The design has no clock requirement.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None.
