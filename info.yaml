@@ -1,8 +1,8 @@
 project:
   title: "1-bit Full Adder"
-  author: "tawmedooh"
+  author: "Tawfeek Alawy (HN9949)"
   discord: ""
-  description: "Adds two input bits and a carry-in bit."
+  description: "ECE 5960 Assignment 22 - 1-bit full adder"
   language: "Verilog"
   clock_hz: 0
   tiles: "1x1"
